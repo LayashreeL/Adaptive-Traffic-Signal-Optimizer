@@ -1,0 +1,16 @@
+settings_version: 0.0.4
+datasets_dir: C:\Users\datasets
+weights_dir: C:\Users\nagen\weights
+runs_dir: C:\Users\nagen\runs
+uuid: e1c4131b2689ea56f188dda812512b2d0ef6edfb3d607302f2e62d2a28ad2766
+sync: true
+api_key: ''
+clearml: true
+comet: true
+dvc: true
+hub: true
+mlflow: true
+neptune: true
+raytune: true
+tensorboard: true
+wandb: true
